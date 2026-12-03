@@ -1,0 +1,19 @@
+rules_version = '2';
+// Paste this into Firebase console > Firestore Database > Rules, then press Publish.
+// Replace OWNER@EXAMPLE.COM with the shop owner's login email (same as ownerEmail in config.js).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner() {
+      return request.auth != null && request.auth.token.email == 'OWNER@EXAMPLE.COM';
+    }
+    // Products and shop settings: anyone can read, only the owner can change.
+    match /catalog/{id} { allow read: if true; allow write: if isOwner(); }
+    match /shop/{id}    { allow read: if true; allow write: if isOwner(); }
+    // Order status (no personal details): anyone can read, only the owner can change.
+    match /tracking/{id} { allow read: if true; allow write: if isOwner(); }
+    // Each customer's orders: only that customer (signed in anonymously) and the owner.
+    match /orders/{uid} {
+      allow read, write: if request.auth != null && (request.auth.uid == uid || isOwner());
+    }
+  }
+}
