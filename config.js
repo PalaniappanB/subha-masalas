@@ -1,19 +1,20 @@
-// Shop settings for the Anjarai website.
-//
-// PREVIEW MODE (now): leave `firebase` as null. The site works fully, but orders and
-// product changes are saved only in each visitor's own browser. Good for showing a client.
-//
-// LIVE MODE: paste the firebaseConfig from your Firebase project below (see SETUP.md),
-// and set ownerEmail to the shop owner's login email. Everything stays on the free plan.
+// Shop settings for the Anjarai website (live mode).
 window.ANJARAI_CONFIG = {
-  // WhatsApp number that receives orders: country code + number, no + or spaces.
-  // In live mode the seller can also change this from the dashboard (Shop settings).
-  whatsapp: "919876543210",
+  // Starting WhatsApp number for orders. The seller can change it later in
+  // Seller dashboard > Shop settings.
+  whatsapp: "919791130573",
 
-  // The only email allowed into the seller dashboard in live mode.
-  ownerEmail: "",
+  // The only email allowed into the seller dashboard.
+  ownerEmail: "palaniappan837@gmail.com",
 
-  // Paste your Firebase web app config here, e.g.
-  // firebase: { apiKey: "...", authDomain: "...", projectId: "...", appId: "..." },
-  firebase: null
+  // Firebase project anjarai-masalas (free Spark plan). These keys are meant to be
+  // public; the security rules in Firebase decide who can read and change data.
+  firebase: {
+    apiKey: "AIzaSyDYYz2364Vm1OxeJcCOlIO4V1jDias081c",
+    authDomain: "anjarai-masalas.firebaseapp.com",
+    projectId: "anjarai-masalas",
+    storageBucket: "anjarai-masalas.firebasestorage.app",
+    messagingSenderId: "965892998818",
+    appId: "1:965892998818:web:e13a037951ff13305439fb"
+  }
 };
