@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anjarai Home Masalas</title>
+<title>Subha Masalas · Homemade Wholeheartedly</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
 <style>
@@ -12,8 +13,8 @@
    PICTURE: three steel bowls of masala at different depths over a turmeric–chilli–leaf glow, moving gently with the pointer
    COLOUR and TYPE: warm white #fffaf3 ground in both themes, deep ink #1f1712, turmeric #f2a516, chilli #e5482e, leaf #2f7d4a; Anek Tamil throughout
    LAYOUT: slim header; immersive hero panel; product grid; how-it-works; footer holds Track order and Seller login; drawers and sheets on top */
-:root{color-scheme:light;--bg:#fffaf3;--card:#ffffff;--ink:#1f1712;--soft:#6f6258;--line:rgba(31,23,18,.1);--line2:rgba(31,23,18,.18);
---tur:#f2a516;--turInk:#94590a;--chilli:#e5482e;--leaf:#2f7d4a;--ok:#2f7d4a;--glass:rgba(255,255,255,.62);--sh:0 1px 2px rgba(60,35,20,.06),0 12px 32px -12px rgba(60,35,20,.18)}
+:root{color-scheme:light;--bg:#fffaf3;--card:#ffffff;--ink:#2b170c;--soft:#6f6258;--line:rgba(43,23,12,.1);--line2:rgba(43,23,12,.18);
+--tur:#f2a516;--turInk:#8a4512;--chilli:#e2531f;--leaf:#2f7d4a;--ok:#2f7d4a;--glass:rgba(255,255,255,.62);--sh:0 1px 2px rgba(60,35,20,.06),0 12px 32px -12px rgba(60,35,20,.18)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Anek Tamil",system-ui,sans-serif;font-stretch:96%;overflow-x:clip}
@@ -26,7 +27,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{c
 .glass{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--line2);background:#fff;font-weight:600;text-decoration:none;white-space:nowrap}
 .btn:hover{border-color:var(--ink)}
-.btn.pri{background:var(--ink);border-color:var(--ink);color:#fff}.btn.pri:hover{background:#3a2c22}
+.btn.pri{background:var(--ink);border-color:var(--ink);color:#fff}.btn.pri:hover{background:#4a2814}
 .btn.tur{background:var(--tur);border-color:var(--tur);color:var(--ink)}
 .btn.wa{background:#1fa855;border-color:#1fa855;color:#fff}
 .btn.sm{min-height:36px;padding:6px 14px;font-size:14px}
@@ -38,7 +39,7 @@ a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{c
 header{position:sticky;top:0;z-index:20;padding:10px max(5vw,16px);background:rgba(255,250,243,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:10px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
-.logo b{font-size:22px;font-stretch:118%}.logo small{display:block;font-size:13px;color:var(--soft);line-height:1}
+.logo img{height:64px;width:auto;display:block}@media(max-width:480px){.logo img{height:50px}}
 .hnav{display:flex;gap:4px}.hnav a{padding:8px 12px;text-decoration:none;font-weight:600;color:var(--soft);border-radius:999px}.hnav a:hover{color:var(--ink)}
 .cartbtn .badge{background:var(--tur);color:var(--ink)}
 /* hero */
@@ -89,7 +90,7 @@ header .wrap{display:flex;align-items:center;gap:10px}
 .card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{font-size:20px}.card .tn{color:var(--turInk);font-weight:600;margin-top:-4px}
 .card p{margin:0;color:var(--soft);font-size:15px;flex:1}
-.heat{display:flex;gap:3px;align-items:center;font-size:13px;color:var(--soft)}.heat i{width:16px;height:5px;border-radius:3px;background:rgba(31,23,18,.1)}.heat i.on{background:var(--chilli)}
+.heat{display:flex;gap:3px;align-items:center;font-size:13px;color:var(--soft)}.heat i{width:16px;height:5px;border-radius:3px;background:rgba(43,23,12,.1)}.heat i.on{background:var(--chilli)}
 .seg{display:flex;padding:3px;background:#f6efe5;border-radius:12px;gap:3px}
 .seg button{flex:1;border:0;background:transparent;border-radius:9px;min-height:36px;font-size:14px;color:var(--soft)}
 .seg button[aria-pressed=true]{background:#fff;color:var(--ink);font-weight:700;box-shadow:0 1px 3px rgba(60,35,20,.15)}
@@ -105,9 +106,9 @@ header .wrap{display:flex;align-items:center;gap:10px}
 /* timeline */
 .steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:16px 0 8px}
 .steps li{position:relative;text-align:center;font-size:13px;color:var(--soft);line-height:1.25;padding:0 2px}
-.steps li::after{content:"";position:absolute;top:12px;right:50%;width:100%;height:3px;background:rgba(31,23,18,.12);z-index:0}
+.steps li::after{content:"";position:absolute;top:12px;right:50%;width:100%;height:3px;background:rgba(43,23,12,.12);z-index:0}
 .steps li:first-child::after{display:none}
-.steps .dot{position:relative;z-index:1;display:grid;place-items:center;width:26px;height:26px;margin:0 auto 8px;border-radius:50%;background:#fff;border:2px solid rgba(31,23,18,.18)}
+.steps .dot{position:relative;z-index:1;display:grid;place-items:center;width:26px;height:26px;margin:0 auto 8px;border-radius:50%;background:#fff;border:2px solid rgba(43,23,12,.18)}
 .steps li.on{color:var(--ink)}.steps li.on::after{background:var(--tur)}
 .steps li.on .dot{background:var(--tur);border-color:var(--tur)}
 .steps li.cur{font-weight:700}.steps li.cur .dot{background:var(--chilli);border-color:var(--chilli);box-shadow:0 0 0 6px rgba(229,72,46,.16)}
@@ -141,13 +142,13 @@ input.i,select.i,textarea.i{width:100%;font-size:16px;padding:10px 12px;border-r
 .radio{display:flex;gap:8px}.radio label{flex:1;display:flex;gap:8px;align-items:center;border:1px solid var(--line2);border-radius:12px;padding:10px;min-height:44px;background:#fff}
 .err{color:var(--chilli);font-size:14px;min-height:20px;margin:8px 0 0}.okm{color:var(--ok)}
 /* overlays */
-.scrim{position:fixed;inset:0;background:rgba(31,23,18,.45);z-index:30;opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim{position:fixed;inset:0;background:rgba(43,23,12,.45);z-index:30;opacity:0;pointer-events:none;transition:opacity .2s}
 body.open .scrim,body.tracking .scrim,body.editing .scrim{opacity:1;pointer-events:auto}
 .drawer{position:fixed;top:0;right:0;bottom:0;width:min(470px,100%);background:var(--bg);z-index:31;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
 body.open .drawer{transform:none}
-.sheet{position:fixed;left:50%;top:50%;width:min(720px,calc(100% - 24px));max-height:calc(100% - 40px);overflow-y:auto;background:var(--bg);border-radius:24px;z-index:31;transform:translate(-50%,-46%);opacity:0;pointer-events:none;transition:.22s;box-shadow:0 30px 80px -20px rgba(31,23,18,.45)}
+.sheet{position:fixed;left:50%;top:50%;width:min(720px,calc(100% - 24px));max-height:calc(100% - 40px);overflow-y:auto;background:var(--bg);border-radius:24px;z-index:31;transform:translate(-50%,-46%);opacity:0;pointer-events:none;transition:.22s;box-shadow:0 30px 80px -20px rgba(43,23,12,.45)}
 body.tracking #trackSheet,body.editing #editSheet{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}
-.toast{position:fixed;left:50%;bottom:24px;z-index:40;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-weight:600;transition:.25s;max-width:calc(100% - 32px);box-shadow:0 16px 40px -12px rgba(31,23,18,.5)}
+.toast{position:fixed;left:50%;bottom:24px;z-index:40;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-weight:600;transition:.25s;max-width:calc(100% - 32px);box-shadow:0 16px 40px -12px rgba(43,23,12,.5)}
 .toast.show{opacity:1;transform:translate(-50%,0)}.toast.bad{background:var(--chilli)}
 .dh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:1}
 .dh h2{font-size:24px}.x{width:44px;height:44px;border:0;background:transparent;font-size:26px}
@@ -181,11 +182,13 @@ body.tracking #trackSheet,body.editing #editSheet{transform:translate(-50%,-50%)
 .gate{max-width:640px;margin:0 auto;padding:clamp(22px,4vw,40px)}
 .gate ol{padding-left:20px;margin:8px 0 0}.gate li{margin:6px 0}
 footer{background:var(--ink);color:#e9dfd3;font-size:15px}
-footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1.3fr;gap:24px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:24px}
 footer h4{margin:0 0 10px;font-size:14px;color:#bfb2a4;font-weight:600}
 footer .linkbtn,footer a{color:#fff;display:block;font-size:16px}
 footer .fine{color:#a89a8c;font-size:14px}
 [hidden]{display:none!important}
+.heat .rate{margin-left:auto;font-weight:600;color:var(--turInk)}
+.vseg button{font-size:13px}
 .plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));column-gap:32px}
 .sheet{display:flex;flex-direction:column;overflow:hidden!important}.sheet .dh{position:static;flex:none}
 .sheetbody{padding:18px;overflow-y:auto;flex:1;overscroll-behavior:contain}
@@ -213,9 +216,8 @@ html,.sheetbody,.db,.cats{scrollbar-width:thin;scrollbar-color:#dcc8aa transpare
 <body>
 <div class="demobar" id="demobar" hidden>Preview version: orders open WhatsApp and are saved on this device only. <a href="#seller">See the seller side</a></div>
 <header><div class="wrap">
-  <a class="logo" href="#shop"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#1f1712"/><circle cx="18" cy="18" r="5" fill="#e5482e"/><g fill="#f2a516"><circle cx="18" cy="7.5" r="3.4"/><circle cx="27" cy="12.8" r="3.4"/><circle cx="27" cy="23.2" r="3.4"/><circle cx="18" cy="28.5" r="3.4"/><circle cx="9" cy="23.2" r="3.4"/><circle cx="9" cy="12.8" r="3.4"/></g></svg>
-    <span><b>Anjarai</b><small>அஞ்சறைப் பெட்டி · home-made masalas</small></span></a>
-  <nav class="hnav" aria-label="Main"><a href="#products">Masalas</a><a href="#how">How it works</a></nav>
+  <a class="logo" href="#shop" aria-label="Subha Masalas home"><img src="img/logo.webp" alt="Subha Masalas · Homemade Wholeheartedly" width="94" height="64"></a>
+  <nav class="hnav" aria-label="Main"><a href="#products">Products</a><a href="#how">How it works</a></nav>
   <a class="btn sm" href="#seller" id="sellerBtn" hidden>Seller<span class="hs"> dashboard</span> <span class="badge" id="newBadge" hidden></span></a>
   <a class="btn sm" href="#shop" id="shopBtn" hidden>View shop</a>
   <button class="btn pri sm cartbtn" id="openCart" aria-label="Open cart">Cart <span class="badge" id="count">0</span></button>
@@ -225,20 +227,20 @@ html,.sheetbody,.db,.cats{scrollbar-width:thin;scrollbar-color:#dcc8aa transpare
 <main id="v-shop">
   <section class="hero"><div class="stage"><div class="hg">
     <div>
-      <div class="eyebrow rv" style="--dl:.05s"><i></i>Ground fresh in Madurai · ships across Tamil Nadu</div>
-      <h1 class="rv" style="--dl:.15s">Masalas ground at home, <span>the way Amma makes them.</span></h1>
+      <div class="eyebrow rv" style="--dl:.05s"><i></i>Homemade in Madurai · ships across Tamil Nadu</div>
+      <h1 class="rv" style="--dl:.15s">Homemade masalas, made <span>wholeheartedly.</span></h1>
       <div class="ta rv" style="--dl:.3s">அம்மா கை மணம், உங்கள் சமையலறைக்கு</div>
-      <p class="rv" style="--dl:.4s">Sambar powder, idli podi, Chettinad masala and more. Sun-dried, slow-roasted and stone-ground in small batches. Order in a minute and confirm on WhatsApp.</p>
+      <p class="rv" style="--dl:.4s">Masalas, podis, infant foods and flour mixes, made fresh in small batches in Madurai with premium-quality ingredients. Order in a minute and confirm on WhatsApp.</p>
       <div class="row rv" style="--dl:.5s"><a class="btn pri" href="#products">Shop masalas</a><a class="btn" href="#how">How it works</a></div>
-      <div class="facts rv" style="--dl:.6s"><span>No preservatives</span><span>Cash on delivery or UPI</span><span>Free delivery above <b id="freeTxt">₹499</b></span></div>
+      <div class="facts rv" style="--dl:.6s"><span>Fresh and authentic</span><span>Cash on delivery or UPI</span><span>Free delivery above <b id="freeTxt">₹499</b></span></div>
     </div>
     <div class="scene" id="scene" aria-hidden="true">
-      <div class="ly pop" data-d="14" style="right:2%;top:0;width:34%;--dl:.45s"><div class="fl c"><img src="img/cut-karuv.webp" alt="" style="filter:blur(1.5px) drop-shadow(0 20px 20px rgba(90,50,20,.15))"></div></div>
-      <div class="ly pop" data-d="8" style="left:0;top:6%;width:26%;--dl:.6s"><div class="fl b"><img src="img/cut-kuzh.webp" alt="" style="filter:blur(2.5px) drop-shadow(0 16px 16px rgba(90,50,20,.12))"></div></div>
-      <div class="ly pop" data-d="26" style="left:14%;top:22%;width:66%;--dl:.2s"><div class="fl"><img src="img/cut-sambar.webp" alt=""></div></div>
-      <div class="ly pop" data-d="40" style="right:0;bottom:2%;width:32%;--dl:.75s"><div class="fl b"><img src="img/cut-sathu.webp" alt=""></div></div>
-      <div class="ly tag pop" data-d="48" style="left:0;bottom:12%;--dl:1s"><b>Sambar Powder</b>சாம்பார் பொடி · 250 g · <span id="heroPrice">₹140</span><br><button class="btn tur sm" id="heroAdd">Add to cart</button></div>
-      <div class="ly tag pop" data-d="34" style="right:4%;top:40%;--dl:1.15s">Stone-ground<b>in small batches</b></div>
+      <div class="ly pop" data-d="14" style="right:2%;top:0;width:34%;--dl:.45s"><div class="fl c"><img src="img/cut-s-turmeric.webp" alt="" style="filter:blur(1.5px) drop-shadow(0 20px 20px rgba(90,50,20,.15))"></div></div>
+      <div class="ly pop" data-d="8" style="left:0;top:6%;width:26%;--dl:.6s"><div class="fl b"><img src="img/cut-s-chilli.webp" alt="" style="filter:blur(2.5px) drop-shadow(0 16px 16px rgba(90,50,20,.12))"></div></div>
+      <div class="ly pop" data-d="26" style="left:14%;top:22%;width:66%;--dl:.2s"><div class="fl"><img src="img/cut-s-sambar.webp" alt=""></div></div>
+      <div class="ly pop" data-d="40" style="right:0;bottom:2%;width:32%;--dl:.75s"><div class="fl b"><img src="img/cut-s-healthmix.webp" alt=""></div></div>
+      <div class="ly tag pop" data-d="48" style="left:0;bottom:12%;--dl:1s"><b>Sambar Powder</b>சாம்பார் பொடி · 250 g · <span id="heroPrice">₹195</span><br><button class="btn tur sm" id="heroAdd">Add to cart</button></div>
+      <div class="ly tag pop" data-d="34" style="right:4%;top:40%;--dl:1.15s">Fresh · Authentic<b>Flavour rich</b></div>
     </div>
   </div></div></section>
 
@@ -275,7 +277,8 @@ html,.sheetbody,.db,.cats{scrollbar-width:thin;scrollbar-color:#dcc8aa transpare
 </div></main>
 
 <footer class="band"><div class="wrap">
-  <div><b style="font-size:20px;color:#fff">Anjarai Home Masalas</b><div class="fine" style="margin-top:6px">அஞ்சறைப் பெட்டி · Madurai, Tamil Nadu<br>Mon–Sat, 8 am – 8 pm</div></div>
+  <div><b style="font-size:20px;color:#fff">Subha Masalas</b><div class="fine" style="margin-top:6px">Homemade Wholeheartedly · Madurai, Tamil Nadu<br>Fresh, authentic, flavour-rich products made with premium-quality ingredients.</div></div>
+  <div><h4>For orders call</h4><span class="fine" style="color:#fff">Subashini JP</span><a href="tel:+919626262960">96262 62960</a><a href="tel:+918925561560">89255 61560</a><a href="https://www.instagram.com/subha_masalas/" target="_blank" rel="noopener">Instagram · @subha_masalas</a></div>
   <div><h4>Your orders</h4><button class="linkbtn" data-track>Track your order</button><a id="waFootLink" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a><span class="fine" id="waFoot"></span></div>
   <div class="fine" id="fineNote">Product pictures are illustrations until the seller uploads photos.</div>
 </div></footer>
@@ -315,8 +318,8 @@ html,.sheetbody,.db,.cats{scrollbar-width:thin;scrollbar-color:#dcc8aa transpare
 <section class="sheet" id="trackSheet" aria-label="Track your order" role="dialog">
   <div class="dh"><div><h2>Track your order</h2><div class="muted small">உங்கள் ஆர்டர் எங்கே இருக்கிறது?</div></div><button class="x" data-closetrack aria-label="Close">×</button></div>
   <div class="sheetbody">
-    <form id="trackForm"><label class="f" for="tid" style="margin-top:0">Order number <span class="muted" style="font-weight:400">(from your WhatsApp message · try ANJ-DEMO1 for an example)</span></label>
-      <div class="g3" style="grid-template-columns:1fr auto"><input class="i" id="tid" placeholder="ANJ-" autocomplete="off"><button class="btn pri">Track</button></div>
+    <form id="trackForm"><label class="f" for="tid" style="margin-top:0">Order number <span class="muted" style="font-weight:400">(from your WhatsApp message · try SM-DEMO1 for an example)</span></label>
+      <div class="g3" style="grid-template-columns:1fr auto"><input class="i" id="tid" placeholder="SM-" autocomplete="off"><button class="btn pri">Track</button></div>
       <div id="trackResult" style="margin-top:12px"></div></form>
     <h3 id="myHead" style="font-size:19px;margin:18px 0 12px">My recent orders</h3>
     <div class="list" id="myOrders"></div>
@@ -327,25 +330,13 @@ html,.sheetbody,.db,.cats{scrollbar-width:thin;scrollbar-color:#dcc8aa transpare
 <script>
 {
 const SITE = location.origin + location.pathname;
-const CATS = [["all","All","எல்லாம்"],["podi","Podi","பொடி"],["kuzhambu","Kuzhambu & rasam","குழம்பு"],["nonveg","Non-veg masala","அசைவ மசாலா"],["health","Health mixes","சத்து"],["other","Other","மற்றவை"]];
+const CATS = [["all","All","எல்லாம்"],["masala","Masala products","மசாலா"],["podi","Podi varieties","பொடி வகைகள்"],["infant","Infant needs","குழந்தை உணவு"],["flour","Flour items","மாவு வகைகள்"],["other","Other","மற்றவை"]];
 const STEPS = ["Placed","Confirmed","Packed","Shipped","Delivered"];
 const CITIES = ["Chennai","Coimbatore","Madurai","Tiruchirappalli","Salem","Tirunelveli","Erode","Vellore","Thoothukudi","Thanjavur","Dindigul","Karaikudi","Nagercoil","Kanchipuram","Hosur","Other (Tamil Nadu)"];
 const DEF_SET = {whatsapp:String((window.ANJARAI_CONFIG || {}).whatsapp || "919876543210"), freeAbove:499, fee:49};
 // Shown only when the shop's database can't be reached (offline preview). The live catalog lives in the database.
-const OFFLINE = [
- ["sambar","kuzhambu","Sambar Powder","சாம்பார் பொடி","Roasted coriander, toor dal, gundu chillies and a touch of fenugreek.",2,[[250,140],[500,270]]],
- ["rasam","kuzhambu","Rasam Powder","ரசப் பொடி","Pepper and cumin forward, for a clear, peppery rasam.",2,[[100,70],[250,160]]],
- ["idli","podi","Idli Podi","இட்லி பொடி","Urad dal, chana dal, sesame and red chilli. Mix with gingelly oil.",2,[[200,120],[500,280]]],
- ["karuv","podi","Karuveppilai Podi","கறிவேப்பிலை பொடி","Curry-leaf powder. Good with hot rice and ghee.",1,[[100,80],[250,190]]],
- ["chettinad","nonveg","Chettinad Chicken Masala","செட்டிநாடு சிக்கன் மசாலா","Kalpasi, marathi mokku, pepper and star anise.",3,[[100,90],[250,210]]],
- ["sathu","health","Sathu Maavu","சத்து மாவு","Ragi, kambu, nuts and 16 grains. Porridge for kids and elders.",0,[[500,260],[1000,490]]],
- ["kuzh","kuzhambu","Kuzhambu Milagai Thool","குழம்பு மிளகாய் தூள்","All-in-one masala for vatha kuzhambu and puli kuzhambu.",3,[[250,150],[500,290]]],
- ["paruppu","podi","Paruppu Podi","பருப்பு பொடி","Mild roasted dal powder. Hot rice, ghee and this, nothing more.",1,[[200,110],[500,260]]],
- ["mutton","nonveg","Mutton Kuzhambu Masala","மட்டன் குழம்பு மசாலா","Deep-roasted spices for Sunday mutton kuzhambu.",3,[[100,95],[250,225]]],
- ["fish","nonveg","Meen Kuzhambu Masala","மீன் குழம்பு மசாலா","Nagercoil-style fish curry masala. Pair with tamarind.",3,[[100,90],[250,210]]],
- ["biryani","nonveg","Dindigul Biryani Masala","திண்டுக்கல் பிரியாணி மசாலா","Seeraga samba style: clove, cinnamon and cardamom forward.",2,[[50,70],[100,130]]],
- ["murungai","health","Murungai Keerai Podi","முருங்கை கீரை பொடி","Moringa leaf powder with roasted dal and garlic.",1,[[100,95],[250,220]]]
-].map(([id,cat,en,ta,desc,heat,p],i)=>({id,cat,en,ta,desc,heat,packs:p.map(([g,price])=>({g,price})),img:"img/"+id+".jpg",active:true,order:i}));
+// The Subha Masalas catalogue (from the price list). Loaded into the database once, and shown if the database can't be reached.
+const OFFLINE = [{"id": "s-turmeric", "cat": "masala", "en": "Turmeric Powder", "ta": "மஞ்சள் தூள்", "desc": "Sun-dried turmeric, ground fine. For daily cooking, kuzhambu and turmeric milk.", "heat": 0, "packs": [{"g": 250, "price": 180}, {"g": 500, "price": 360}, {"g": 1000, "price": 720}], "variants": [], "img": "img/s-turmeric.jpg", "active": true, "order": 0}, {"id": "s-sambar", "cat": "masala", "en": "Sambar Powder", "ta": "சாம்பார் பொடி", "desc": "Roasted coriander, dal and red chillies for a thick, aromatic sambar.", "heat": 2, "packs": [{"g": 250, "price": 195}, {"g": 500, "price": 390}, {"g": 1000, "price": 780}], "variants": [], "img": "img/s-sambar.jpg", "active": true, "order": 1}, {"id": "s-coriander", "cat": "masala", "en": "Coriander Powder", "ta": "மல்லித் தூள்", "desc": "Roasted coriander seeds, ground fresh. A base for most gravies.", "heat": 0, "packs": [{"g": 250, "price": 150}, {"g": 500, "price": 300}, {"g": 1000, "price": 600}], "variants": [], "img": "img/s-coriander.jpg", "active": true, "order": 2}, {"id": "s-cumin", "cat": "masala", "en": "Cumin Powder", "ta": "சீரகத் தூள்", "desc": "Pure cumin, roasted and ground. For rasam, buttermilk and curries.", "heat": 0, "packs": [{"g": 250, "price": 275}, {"g": 500, "price": 550}, {"g": 1000, "price": 1100}], "variants": [], "img": "img/s-cumin.jpg", "active": true, "order": 3}, {"id": "s-cumincor", "cat": "masala", "en": "Cumin and Coriander Powder", "ta": "சீரக மல்லித் தூள்", "desc": "Cumin and coriander blended in the right ratio for everyday curries.", "heat": 0, "packs": [{"g": 250, "price": 200}, {"g": 500, "price": 400}, {"g": 1000, "price": 800}], "variants": [], "img": "img/s-cumincor.jpg", "active": true, "order": 4}, {"id": "s-chilli", "cat": "masala", "en": "Red Chilli Powder", "ta": "மிளகாய்த் தூள்", "desc": "Sun-dried red chillies, ground for colour and heat.", "heat": 3, "packs": [{"g": 250, "price": 190}, {"g": 500, "price": 375}, {"g": 1000, "price": 750}], "variants": [], "img": "img/s-chilli.jpg", "active": true, "order": 5}, {"id": "s-kulambu", "cat": "masala", "en": "Kulambu Powder", "ta": "குழம்பு பொடி", "desc": "All-in-one masala for kara kulambu and puli kulambu.", "heat": 2, "packs": [{"g": 250, "price": 200}, {"g": 500, "price": 400}, {"g": 1000, "price": 800}], "variants": [], "img": "img/s-kulambu.jpg", "active": true, "order": 6}, {"id": "s-vathal", "cat": "masala", "en": "Vathal Kulambu Powder", "ta": "வத்தக் குழம்பு பொடி", "desc": "Tangy, spicy blend made for vathal kulambu with tamarind.", "heat": 3, "packs": [{"g": 250, "price": 200}, {"g": 500, "price": 400}, {"g": 1000, "price": 800}], "variants": [], "img": "img/s-vathal.jpg", "active": true, "order": 7}, {"id": "s-sourashtra", "cat": "masala", "en": "Sourashtra Kulambu Powder", "ta": "சௌராஷ்டிரா குழம்பு பொடி", "desc": "Traditional Sourashtra-style kulambu masala from Madurai kitchens.", "heat": 2, "packs": [{"g": 250, "price": 190}, {"g": 500, "price": 375}, {"g": 1000, "price": 750}], "variants": [], "img": "img/s-sourashtra.jpg", "active": true, "order": 8}, {"id": "s-chickenkul", "cat": "masala", "en": "Chicken Kulambu Masala", "ta": "சிக்கன் குழம்பு மசாலா", "desc": "Roasted spice blend for a rich, home-style chicken kulambu.", "heat": 3, "packs": [{"g": 250, "price": 210}, {"g": 500, "price": 425}, {"g": 1000, "price": 850}], "variants": [], "img": "img/s-chickenkul.jpg", "active": true, "order": 9}, {"id": "s-mutton", "cat": "masala", "en": "Mutton Kulambu Masala", "ta": "மட்டன் குழம்பு மசாலா", "desc": "Deep-roasted spices for Sunday mutton kulambu.", "heat": 3, "packs": [{"g": 250, "price": 225}, {"g": 500, "price": 450}, {"g": 1000, "price": 900}], "variants": [], "img": "img/s-mutton.jpg", "active": true, "order": 10}, {"id": "s-chicken65", "cat": "masala", "en": "Chicken 65 Masala", "ta": "சிக்கன் 65 மசாலா", "desc": "Spicy marinade masala for crisp chicken 65 fry.", "heat": 3, "packs": [{"g": 250, "price": 190}, {"g": 500, "price": 375}, {"g": 1000, "price": 750}], "variants": [], "img": "img/s-chicken65.jpg", "active": true, "order": 11}, {"id": "s-biryani", "cat": "podi", "en": "Biryani Podi", "ta": "பிரியாணி பொடி", "desc": "Aromatic whole-spice blend for biryani and pulao.", "heat": 2, "packs": [{"g": 250, "price": 50}, {"g": 500, "price": 100}, {"g": 1000, "price": 200}], "variants": [], "img": "img/s-biryani.jpg", "active": true, "order": 12}, {"id": "s-idli", "cat": "podi", "en": "Idli Podi", "ta": "இட்லி பொடி", "desc": "Roasted dals, sesame and red chilli. Mix with gingelly oil for idli and dosa.", "heat": 2, "packs": [{"g": 250, "price": 180}, {"g": 500, "price": 360}, {"g": 1000, "price": 720}], "variants": [], "img": "img/s-idli.jpg", "active": true, "order": 13}, {"id": "s-paruppu", "cat": "podi", "en": "Paruppu Podi", "ta": "பருப்பு பொடி", "desc": "Mild roasted dal powder. Hot rice, ghee and this, nothing more.", "heat": 1, "packs": [{"g": 250, "price": 180}, {"g": 500, "price": 360}, {"g": 1000, "price": 720}], "variants": [], "img": "img/s-paruppu.jpg", "active": true, "order": 14}, {"id": "s-puliyotharai", "cat": "podi", "en": "Puliyotharai Enhancing Podi", "ta": "புளியோதரை பொடி", "desc": "Roasted spice and dal mix that lifts puliyotharai (tamarind rice).", "heat": 2, "packs": [{"g": 250, "price": 150}, {"g": 500, "price": 300}, {"g": 1000, "price": 600}], "variants": [], "img": "img/s-puliyotharai.jpg", "active": true, "order": 15}, {"id": "s-rasam", "cat": "podi", "en": "Rasam Podi", "ta": "ரசப் பொடி", "desc": "Pepper and cumin forward, for a clear, peppery rasam.", "heat": 2, "packs": [{"g": 250, "price": 300}, {"g": 500, "price": 600}, {"g": 1000, "price": 1200}], "variants": [], "img": "img/s-rasam.jpg", "active": true, "order": 16}, {"id": "s-cerelac", "cat": "infant", "en": "Instant Cerelac Powder", "ta": "உடனடி செரிலாக் பொடி", "desc": "Homemade instant cerelac from rice poha or red rice poha. Mix with warm water or milk.", "heat": 0, "packs": [{"g": 250, "price": 200}, {"g": 500, "price": 400}, {"g": 1000, "price": 800}], "variants": ["Rice Poha", "Red Rice Poha"], "img": "img/s-cerelac.jpg", "active": true, "order": 17}, {"id": "s-ragikoozh", "cat": "infant", "en": "Sprouted Raagi Koozh Powder", "ta": "முளைகட்டிய கேழ்வரகு கூழ் மாவு", "desc": "Sprouted ragi, dried and ground for smooth koozh and porridge.", "heat": 0, "packs": [{"g": 250, "price": 200}, {"g": 500, "price": 400}, {"g": 1000, "price": 800}], "variants": [], "img": "img/s-ragikoozh.jpg", "active": true, "order": 18}, {"id": "s-ricekoozh", "cat": "infant", "en": "Rice Koozh Powder", "ta": "அரிசி கூழ் மாவு", "desc": "Fine rice powder for soft, easy koozh.", "heat": 0, "packs": [{"g": 250, "price": 175}, {"g": 500, "price": 350}, {"g": 1000, "price": 700}], "variants": [], "img": "img/s-ricekoozh.jpg", "active": true, "order": 19}, {"id": "s-uradkali", "cat": "flour", "en": "Urid Kali Powder", "ta": "உளுந்து களி மாவு", "desc": "Ready mix for traditional ulundhu kali, in white or black urad.", "heat": 0, "packs": [{"g": 250, "price": 160}, {"g": 500, "price": 320}, {"g": 1000, "price": 640}], "variants": ["White", "Black"], "img": "img/s-uradkali.jpg", "active": true, "order": 20}, {"id": "s-healthmix", "cat": "flour", "en": "Health Mix", "ta": "சத்து மாவு", "desc": "Multi-grain health mix for porridge, for the whole family.", "heat": 0, "packs": [{"g": 250, "price": 250}, {"g": 500, "price": 500}, {"g": 1000, "price": 1000}], "variants": [], "img": "img/s-healthmix.jpg", "active": true, "order": 21}];
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -355,12 +346,12 @@ const gram = w => num(w) >= 1000 ? (num(w)/1000) + " kg" : num(w) + " g";
 const safeImg = u => (typeof u === "string" && (/^img\/[a-z0-9-]+\.jpg$/.test(u) || /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(u) || u.startsWith("https://"))) ? u : "img/sambar.jpg";
 const when = t => new Date(num(t)).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
 const dayKey = t => { const d = new Date(num(t)); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); };
-const newId = () => "ANJ-" + Array.from({length:5}, () => "23456789ABCDEFGHJKLMNPQRSTUVWXYZ"[Math.floor(Math.random()*32)]).join("");
+const newId = () => "SM-" + Array.from({length:5}, () => "23456789ABCDEFGHJKLMNPQRSTUVWXYZ"[Math.floor(Math.random()*32)]).join("");
 const ls = { get(k,d){ try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch(e){ return d; } }, set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
 
 let db = null, user = null, uid = null, seller = false, mode = "loading";
 let products = [], settings = {...DEF_SET}, tracking = {}, myOrders = ls.get("anjarai-myorders", []), allOrders = [];
-let animateGrid = true, cat = "all", sel = {}, cart = ls.get("anjarai-cart2", {}), pendingId = newId(), sub = "orders", ofilter = "All", oquery = "", period = 30;
+let animateGrid = true, cat = "all", sel = {}, selV = {}, cart = ls.get("anjarai-cart2", {}), pendingId = newId(), sub = "orders", ofilter = "All", oquery = "", period = 30;
 let editing = null, editImg = "", notify = {}, busy = {}, delArm = null;
 
 /* ---------- motion: hero parallax, particles, reveals, add-to-cart flight ---------- */
@@ -442,10 +433,10 @@ function renderCats() {
 }
 function renderGrid() {
   const c = CATS.find(x => x[0] === cat) || CATS[0];
-  $("#catTitle").textContent = cat === "all" ? "All masalas" : c[1] + " · " + c[2];
+  $("#catTitle").textContent = cat === "all" ? "All products" : c[1] + " · " + c[2];
   $("#deliveryLine").textContent = `Free delivery above ${money(settings.freeAbove)} · ships in 2–4 days`;
   $("#freeTxt").textContent = money(settings.freeAbove);
-  const hp = products.find(x => x.id === "sambar"); $("#heroPrice").textContent = hp?.packs?.[0] ? money(hp.packs[0].price) : "₹140";
+  const hp = products.find(x => x.id === "s-sambar"); $("#heroPrice").textContent = hp?.packs?.[0] ? money(hp.packs[0].price) : "₹195";
   $("#waFoot").textContent = "+" + waNum(); $("#waFootLink").href = "https://wa.me/" + waNum();
   $("#shopNote").innerHTML = mode === "offline" ? `<div class="note">Preview mode: the shop's live data can't be reached here, so this shows a few sample masalas and orders are saved only on this device.</div>` : "";
   const list = visible().filter(p => cat === "all" || p.cat === cat);
@@ -453,11 +444,14 @@ function renderGrid() {
   if (!list.length) { $("#grid").innerHTML = `<div class="empty">No masalas listed yet.${seller ? " Add your first product from the Seller tab." : " Please check back soon."}</div>`; return; }
   $("#grid").innerHTML = list.map(p => {
     const packs = Array.isArray(p.packs) ? p.packs : [], i = Math.min(sel[p.id] || 0, Math.max(0, packs.length - 1)), pk = packs[i] || {g:0,price:0};
-    const key = p.id + ":" + i, q = cart[key]?.q || 0, h = num(p.heat), ce = CATS.find(x => x[0] === p.cat);
+    const vars = Array.isArray(p.variants) ? p.variants.filter(Boolean) : [], vi = Math.min(selV[p.id] || 0, Math.max(0, vars.length - 1));
+    const key = p.id + ":" + i + (vars.length ? ":" + vi : ""), q = cart[key]?.q || 0, h = num(p.heat), ce = CATS.find(x => x[0] === p.cat);
+    const kg = packs.find(x => num(x.g) === 1000);
     return `<article class="card glass stacked">
       <div class="img"><img src="${esc(safeImg(p.img))}" alt="${esc(p.en)}" loading="lazy"><span class="chip">${esc(ce ? ce[1] : "Masala")}</span></div>
       <div class="body"><h3>${esc(p.en)}</h3><div class="tn">${esc(p.ta)}</div><p>${esc(p.desc)}</p>
-      <div class="heat">${h ? "Spice" : "Not spicy"}&nbsp;${h ? [1,2,3].map(n => `<i class="${n<=h?"on":""}"></i>`).join("") : ""}</div>
+      <div class="heat">${h ? "Spice" : "Not spicy"}&nbsp;${h ? [1,2,3].map(n => `<i class="${n<=h?"on":""}"></i>`).join("") : ""}${kg ? `<span class="rate">${money(kg.price)}/kg</span>` : ""}</div>
+      ${vars.length ? `<div class="seg vseg">${vars.map((x,j) => `<button data-pv="${esc(p.id)}" data-i="${j}" aria-pressed="${j===vi}">${esc(x)}</button>`).join("")}</div>` : ""}
       ${packs.length > 1 ? `<div class="seg">${packs.map((x,j) => `<button data-p="${esc(p.id)}" data-i="${j}" aria-pressed="${j===i}">${gram(x.g)}</button>`).join("")}</div>` : `<div class="muted small">${gram(pk.g)} pack</div>`}
       <div class="buy"><span class="price">${money(pk.price)}</span>${q ? `<div class="qty"><button data-dec="${esc(key)}" aria-label="Remove one">−</button><b>${q}</b><button data-inc="${esc(key)}" aria-label="Add one">+</button></div>` : `<button class="btn pri" data-inc="${esc(key)}">Add</button>`}</div></div>
     </article>`;
@@ -468,9 +462,11 @@ function renderGrid() {
 /* ---------- cart ---------- */
 function cartItems() {
   return Object.entries(cart).map(([k, v]) => {
-    const [id, i] = k.split(":"), p = products.find(x => x.id === id), pk = p?.packs?.[i];
+    const [id, i, vi] = k.split(":"), p = products.find(x => x.id === id), pk = p?.packs?.[i];
     if (!p || !pk || p.active === false || !(v.q > 0)) return null;
-    return {k, pid:p.id, en:p.en, ta:p.ta, img:p.img, g:num(pk.g), price:num(pk.price), q:v.q};
+    const vars = Array.isArray(p.variants) ? p.variants.filter(Boolean) : [], vn = vi !== undefined ? vars[+vi] : "";
+    if (vars.length && !vn) return null;
+    return {k, pid:p.id, en:p.en + (vn ? " (" + vn + ")" : ""), ta:p.ta, img:p.img, g:num(pk.g), price:num(pk.price), q:v.q};
   }).filter(Boolean);
 }
 const totals = list => { const s = list.reduce((a, x) => a + x.price * x.q, 0), d = s && s < num(settings.freeAbove) ? num(settings.fee) : 0; return {sub:s, del:d, tot:s + d}; };
@@ -498,7 +494,7 @@ function buildOrder() {
     name:v("#name"), phone:v("#phone"), addr:v("#addr"), city:v("#city"), pin:v("#pin"), pay:document.querySelector("input[name=pay]:checked").value, notes:v("#notes")};
 }
 function orderText(o) {
-  return [`*New order ${o.id}*`, "", ...o.items.map((x, i) => `${i+1}. ${x.en} (${x.ta}) – ${gram(x.g)} × ${x.q} = ${money(x.price * x.q)}`), "",
+  return [`*New order ${o.id} · Subha Masalas*`, "", ...o.items.map((x, i) => `${i+1}. ${x.en} (${x.ta}) – ${gram(x.g)} × ${x.q} = ${money(x.price * x.q)}`), "",
     `Items: ${money(o.sub)}`, `Delivery: ${o.del ? money(o.del) : "Free"}`, `*Total: ${money(o.tot)}*`, "",
     `Name: ${o.name}`, `Phone: ${o.phone}`, `Address: ${o.addr}, ${o.city} – ${o.pin}`, `Payment: ${o.pay}`, o.notes ? `Notes: ${o.notes}` : "", "",
     `Track: ${SITE}#track`].filter((l, i, a) => l !== "" || a[i-1] !== "").join("\n");
@@ -547,9 +543,9 @@ addEventListener("keydown", e => { if (e.key === "Escape") { closeCart(); closeT
 /* ---------- tracking ---------- */
 // A sample order, shown so customers (and you) can see what tracking looks like. Clearly marked as an example.
 const DAY = 864e5, NOW = Date.now();
-const DEMO = {id:"ANJ-DEMO1", demo:true, at:NOW - 2.2 * DAY, pay:"UPI", sub:470, del:0, tot:470,
-  items:[{en:"Sambar Powder", g:250, price:140, q:2}, {en:"Idli Podi", g:200, price:120, q:1}, {en:"Karuveppilai Podi", g:100, price:80, q:1}]};
-const DEMO_T = {"ANJ-DEMO1":{status:"Shipped", paid:true, courier:"ST Courier", awb:"ST4471 2099",
+const DEMO = {id:"SM-DEMO1", demo:true, at:NOW - 2.2 * DAY, pay:"UPI", sub:555, del:0, tot:555,
+  items:[{en:"Sambar Powder", g:250, price:195, q:1}, {en:"Idli Podi", g:250, price:180, q:1}, {en:"Turmeric Powder", g:250, price:180, q:1}]};
+const DEMO_T = {"SM-DEMO1":{status:"Shipped", paid:true, courier:"ST Courier", awb:"ST4471 2099",
   hist:[{s:"Confirmed", at:NOW - 2.1 * DAY}, {s:"Packed", at:NOW - 1.4 * DAY}, {s:"Shipped", at:NOW - .8 * DAY}]}};
 const trk = id => tracking[id] || DEMO_T[id] || {};
 const statusOf = id => trk(id).status || "Placed";
@@ -593,7 +589,7 @@ function renderTrack() {
 $("#trackForm").addEventListener("submit", async e => {
   e.preventDefault();
   const id = v("#tid").toUpperCase().replace(/\s/g, ""), out = $("#trackResult");
-  if (!/^ANJ-[A-Z0-9]{5}$/.test(id)) { out.innerHTML = `<div class="err">Order numbers look like ANJ-7K2Q9.</div>`; return; }
+  if (!/^(SM|ANJ)-[A-Z0-9]{5}$/.test(id)) { out.innerHTML = `<div class="err">Order numbers look like SM-7K2Q9.</div>`; return; }
   const mine = myOrders.find(o => o.id === id);
   if (id === DEMO.id) { out.innerHTML = trackCard(DEMO); return; }
   if (!db) { out.innerHTML = mine ? trackCard(mine) : `<div class="muted">Tracking needs the live shop. Check your WhatsApp chat for updates.</div>`; return; }
@@ -609,10 +605,10 @@ $("#trackForm").addEventListener("submit", async e => {
 function nextStep(st) { const i = STEPS.indexOf(st); return i >= 0 && i < STEPS.length - 1 ? STEPS[i + 1] : null; }
 function notifyText(o, st) {
   const t = tracking[o.id] || {};
-  const m = {Confirmed:`Vanakkam ${o.name}! Your Anjarai order ${o.id} is confirmed. We're grinding your masalas fresh.`,
+  const m = {Confirmed:`Vanakkam ${o.name}! Your Subha Masalas order ${o.id} is confirmed. We're preparing it fresh.`,
     Packed:`Your order ${o.id} is packed and will ship soon.`,
     Shipped:`Your order ${o.id} has shipped${t.courier ? " via " + t.courier : ""}${t.awb ? " (tracking no. " + t.awb + ")" : ""}.`,
-    Delivered:`Your order ${o.id} is delivered. Thank you for choosing Anjarai! Nandri.`,
+    Delivered:`Your order ${o.id} is delivered. Thank you for choosing Subha Masalas! Nandri.`,
     Cancelled:`Your order ${o.id} has been cancelled.${t.note ? " " + t.note : ""}`}[st] || `Update on order ${o.id}: ${st}.`;
   return m + (o.pay === "UPI" && !t.paid && st === "Confirmed" ? ` Total ${money(o.tot)}. Please pay by UPI to this number.` : "") + `\nTrack: ${SITE}#track`;
 }
@@ -716,6 +712,7 @@ function renderEditor() {
       <div><label class="f" for="pta">Name (Tamil)</label><input class="i" id="pta" value="${esc(p.ta)}" placeholder="சாம்பார் பொடி"></div></div>
     <div class="g2"><div><label class="f" for="pcat">Category</label><select class="i" id="pcat">${CATS.slice(1).map(([k, en]) => `<option value="${k}" ${p.cat === k ? "selected" : ""}>${en}</option>`).join("")}</select></div>
       <div><label class="f" for="pheat">Spice level</label><select class="i" id="pheat">${["Not spicy","Mild","Medium","Hot"].map((l, i) => `<option value="${i}" ${num(p.heat) === i ? "selected" : ""}>${l}</option>`).join("")}</select></div></div>
+    <label class="f" for="pvar">Types (optional)</label><input class="i" id="pvar" value="${esc((Array.isArray(p.variants) ? p.variants : []).join(", "))}" placeholder="e.g. White, Black (comma separated)">
     <label class="f" for="pdesc">Short description</label><textarea class="i" id="pdesc" rows="2">${esc(p.desc)}</textarea>
     <label class="f">Pack sizes and prices (up to 3)</label>
     ${packs.map((k, i) => `<div class="g2" style="margin-bottom:6px"><input class="i" id="pg${i}" inputmode="numeric" placeholder="Grams, e.g. 250" value="${k.g ?? ""}" aria-label="Pack ${i+1} grams"><input class="i" id="pp${i}" inputmode="numeric" placeholder="Price ₹" value="${k.price ?? ""}" aria-label="Pack ${i+1} price"></div>`).join("")}
@@ -737,7 +734,7 @@ async function saveProduct() {
   if (!packs.length) return $("#perr").textContent = "Add at least one pack size with a price.";
   if (!db) return $("#perr").textContent = "The shop's data can't be reached here, so changes can't be saved.";
   const old = editing !== "new" ? products.find(x => x.id === editing) : null, id = old ? old.id : slug(en);
-  const doc = {en, ta:v("#pta"), cat:$("#pcat").value, heat:num($("#pheat").value), desc:v("#pdesc"), packs,
+  const doc = {en, ta:v("#pta"), cat:$("#pcat").value, variants:v("#pvar").split(",").map(x => x.trim()).filter(Boolean).slice(0, 6), heat:num($("#pheat").value), desc:v("#pdesc"), packs,
     img:editImg || old?.img || "img/sambar.jpg", active:old ? old.active !== false : true, order:old ? num(old.order) : products.length};
   $("#psave").disabled = true; $("#psave").textContent = "Saving…";
   try {
@@ -805,9 +802,10 @@ document.addEventListener("click", async e => {
   if (d.close !== undefined) closeCart();
   if (d.track !== undefined) { e.preventDefault(); openTrack(); return; }
   if (d.closetrack !== undefined) { closeTrack(); if (b.closest(".empty")) $("#products").scrollIntoView(); return; }
-  if (b.id === "heroAdd") { const p = products.find(x => x.id === "sambar") || visible()[0]; if (p) { fly(document.querySelector("#scene .ly:nth-child(3) img")); addTo(p.id + ":0", 1); } return; }
+  if (b.id === "heroAdd") { const p = products.find(x => x.id === "s-sambar") || visible()[0]; if (p) { fly(document.querySelector("#scene .ly:nth-child(3) img")); addTo(p.id + ":0", 1); } return; }
   if (d.c) { cat = d.c; animateGrid = true; renderCats(); renderGrid(); }
   else if (d.p) { sel[d.p] = +d.i; renderGrid(); }
+  else if (d.pv) { selV[d.pv] = +d.i; renderGrid(); }
   else if (d.inc) { fly(b.closest(".card")?.querySelector(".img img")); addTo(d.inc, 1); }
   else if (d.dec) addTo(d.dec, -1);
   else if (d.s) { sub = d.s; document.querySelectorAll("#subtabs button").forEach(x => x.setAttribute("aria-pressed", x === b)); for (const n of ["orders","stats","products","settings"]) $("#s-"+n).hidden = n !== sub; }
@@ -834,7 +832,7 @@ function fsAdapter(F, fdb) {
   const sd = s => ({id:s.id, exists:s.exists(), data:() => s.data(), metadata:{fromCache:s.metadata.fromCache}});
   const D = p => { const r = F.doc(fdb, p); return {id:r.id, path:p, get:async () => sd(await F.getDoc(r)), set:d => F.setDoc(r, JSON.parse(JSON.stringify(d))), update:d => F.updateDoc(r, JSON.parse(JSON.stringify(d))), delete:() => F.deleteDoc(r),
     onSnapshot:(n, e) => F.onSnapshot(r, x => n(sd(x)), e)}; };
-  const C = p => { const r = F.collection(fdb, p); return {path:p, doc:id => D(p + "/" + id), onSnapshot:(n, e) => F.onSnapshot(r, x => n({docs:x.docs.map(sd), size:x.size, empty:x.empty}), e)}; };
+  const C = p => { const r = F.collection(fdb, p); return {path:p, doc:id => D(p + "/" + id), get:async () => { const x = await F.getDocs(r); return {docs:x.docs.map(sd), size:x.size, empty:x.empty}; }, onSnapshot:(n, e) => F.onSnapshot(r, x => n({docs:x.docs.map(sd), size:x.size, empty:x.empty}), e)}; };
   return {doc:D, collection:C};
 }
 function demoSeed() {
@@ -844,15 +842,15 @@ function demoSeed() {
   const it = (id, i, q) => { const p = OFFLINE.find(x => x.id === id), k = p.packs[i]; return {pid:id, en:p.en, ta:p.ta, g:k.g, price:k.price, q}; };
   const mk = (id, days, name, phone, city, items, pay) => { const sub = items.reduce((a, x) => a + x.price * x.q, 0), del = sub < 499 ? 49 : 0;
     return {id, at:now - days * D, items, sub, del, tot:sub + del, name, phone, addr:"Sample address", city, pin:"600001", pay, notes:""}; };
-  m["orders/demo-a"] = {list:[mk("ANJ-K7Q2M", .15, "Lakshmi (sample)", "9840011110", "Madurai", [it("sambar",0,2), it("idli",0,1)], "Cash on delivery"), mk("ANJ-3HX8P", 3, "Lakshmi (sample)", "9840011110", "Madurai", [it("sathu",0,2)], "UPI")]};
-  m["orders/demo-b"] = {list:[mk("ANJ-9TRW4", 1, "Karthik (sample)", "9790022220", "Chennai", [it("chettinad",0,3), it("biryani",1,1)], "UPI"), mk("ANJ-6ZD3L", 8, "Karthik (sample)", "9790022220", "Chennai", [it("fish",1,1)], "UPI")]};
-  m["orders/demo-c"] = {list:[mk("ANJ-M4P2D", 6, "Priya (sample)", "9500033330", "Coimbatore", [it("sambar",1,1), it("karuv",0,2)], "Cash on delivery"), mk("ANJ-R8T5W", 11, "Priya (sample)", "9500033330", "Coimbatore", [it("rasam",1,2), it("paruppu",0,1)], "Cash on delivery")]};
+  m["orders/demo-a"] = {list:[mk("SM-K7Q2M", .15, "Lakshmi (sample)", "9840011110", "Madurai", [it("s-sambar",0,2), it("s-idli",0,1)], "Cash on delivery"), mk("SM-3HX8P", 3, "Lakshmi (sample)", "9840011110", "Madurai", [it("s-healthmix",0,2)], "UPI")]};
+  m["orders/demo-b"] = {list:[mk("SM-9TRW4", 1, "Karthik (sample)", "9790022220", "Chennai", [it("s-chickenkul",0,3), it("s-biryani",1,1)], "UPI"), mk("SM-6ZD3L", 8, "Karthik (sample)", "9790022220", "Chennai", [it("s-mutton",1,1)], "UPI")]};
+  m["orders/demo-c"] = {list:[mk("SM-M4P2D", 6, "Priya (sample)", "9500033330", "Coimbatore", [it("s-sambar",1,1), it("s-turmeric",0,2)], "Cash on delivery"), mk("SM-R8T5W", 11, "Priya (sample)", "9500033330", "Coimbatore", [it("s-rasam",1,2), it("s-paruppu",0,1)], "Cash on delivery")]};
   const h = (st, at) => st.map((s, i) => ({s, at:now - (at - i * .4) * D}));
-  m["tracking/ANJ-3HX8P"] = {status:"Shipped", paid:true, courier:"ST Courier", awb:"ST4471 2099", hist:h(["Confirmed","Packed","Shipped"], 2.8)};
-  m["tracking/ANJ-9TRW4"] = {status:"Confirmed", paid:true, hist:h(["Confirmed"], .8)};
-  m["tracking/ANJ-6ZD3L"] = {status:"Delivered", paid:true, courier:"Professional Courier", awb:"PC88 2014", hist:h(["Confirmed","Packed","Shipped","Delivered"], 7.6)};
-  m["tracking/ANJ-M4P2D"] = {status:"Delivered", paid:true, hist:h(["Confirmed","Packed","Shipped","Delivered"], 5.8)};
-  m["tracking/ANJ-R8T5W"] = {status:"Delivered", paid:true, hist:h(["Confirmed","Packed","Shipped","Delivered"], 10.6)};
+  m["tracking/SM-3HX8P"] = {status:"Shipped", paid:true, courier:"ST Courier", awb:"ST4471 2099", hist:h(["Confirmed","Packed","Shipped"], 2.8)};
+  m["tracking/SM-9TRW4"] = {status:"Confirmed", paid:true, hist:h(["Confirmed"], .8)};
+  m["tracking/SM-6ZD3L"] = {status:"Delivered", paid:true, courier:"Professional Courier", awb:"PC88 2014", hist:h(["Confirmed","Packed","Shipped","Delivered"], 7.6)};
+  m["tracking/SM-M4P2D"] = {status:"Delivered", paid:true, hist:h(["Confirmed","Packed","Shipped","Delivered"], 5.8)};
+  m["tracking/SM-R8T5W"] = {status:"Delivered", paid:true, hist:h(["Confirmed","Packed","Shipped","Delivered"], 10.6)};
   return m;
 }
 function localAdapter() {
@@ -864,7 +862,8 @@ function localAdapter() {
   const D = p => ({id:last(p), path:p, get:async () => sd(p), set:async d => { store.set(p, clone(d)); save(); fire(); },
     update:async d => { if (!store.has(p)) throw {code:"not-found"}; store.set(p, {...store.get(p), ...clone(d)}); save(); fire(); },
     delete:async () => { store.delete(p); save(); fire(); }, onSnapshot:n => { const f = () => n(sd(p)); subs.add(f); setTimeout(f); return () => subs.delete(f); }});
-  const C = c => ({path:c, doc:id => D(c + "/" + id), onSnapshot:n => { const f = () => { const docs = [...store.keys()].filter(k => k.startsWith(c + "/") && seg(k) === seg(c) + 1).map(sd); n({docs, size:docs.length, empty:!docs.length}); }; subs.add(f); setTimeout(f); return () => subs.delete(f); }});
+  const list = c => { const docs = [...store.keys()].filter(k => k.startsWith(c + "/") && seg(k) === seg(c) + 1).map(sd); return {docs, size:docs.length, empty:!docs.length}; };
+  const C = c => ({path:c, doc:id => D(c + "/" + id), get:async () => list(c), onSnapshot:n => { const f = () => { const docs = [...store.keys()].filter(k => k.startsWith(c + "/") && seg(k) === seg(c) + 1).map(sd); n({docs, size:docs.length, empty:!docs.length}); }; subs.add(f); setTimeout(f); return () => subs.delete(f); }});
   save();
   return {doc:D, collection:C};
 }
@@ -895,6 +894,21 @@ function setSeller(on) {
   }, () => toast("Couldn't load orders. Check your connection.", true));
   if (!on) { unsubSeller?.(); unsubSeller = null; allOrders = []; $("#newBadge").hidden = true; }
   route(); renderSellerOrders(); renderStats(); renderProducts(); renderSettings();
+}
+const CATALOG_VERSION = "subha-1";
+const OLD_SAMPLES = ["sambar","rasam","idli","karuv","chettinad","sathu","kuzh","paruppu","mutton","fish","biryani","murungai"];
+async function seedIfEmpty() {
+  try {
+    const st = await db.doc("shop/settings").get(), cur = st.exists ? st.data() : {};
+    if (cur.catalogVersion === CATALOG_VERSION) return;
+    toast("Setting up the Subha Masalas catalogue…");
+    for (const id of OLD_SAMPLES) await db.doc("catalog/" + id).delete();
+    for (const p of OFFLINE) await db.doc("catalog/" + p.id).set(docOf(p));
+    const os = await db.collection("orders").get(); for (const d of os.docs) await db.doc("orders/" + d.id).delete();
+    const ts = await db.collection("tracking").get(); for (const d of ts.docs) await db.doc("tracking/" + d.id).delete();
+    await db.doc("shop/settings").set({freeAbove:499, fee:49, ...cur, whatsapp:DEF_SET.whatsapp, catalogVersion:CATALOG_VERSION});
+    toast(`Done: ${OFFLINE.length} Subha Masalas products added and test orders cleared.`);
+  } catch (err) { toast(errText(err, "set up the catalogue"), true); }
 }
 function startShared() {
   db.collection("catalog").onSnapshot(s => {
@@ -943,7 +957,9 @@ const timer = setTimeout(() => { if (mode === "loading") goOffline(); }, 10000);
     au.onAuthStateChanged(auth, async u => {
       if (!u) { setSeller(false); try { await au.signInAnonymously(auth); } catch (err) {} return; }
       uid = u.uid; subscribeMine();
-      setSeller(!u.isAnonymous && (u.email || "").toLowerCase() === ownerEmail);
+      const own = !u.isAnonymous && (u.email || "").toLowerCase() === ownerEmail;
+      setSeller(own);
+      if (own) seedIfEmpty();
     });
   } catch (err) { db = null; clearTimeout(timer); goOffline(); }
 })();

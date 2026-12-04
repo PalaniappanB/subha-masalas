@@ -1,8 +1,8 @@
-// Shop settings for the Anjarai website (live mode).
+// Shop settings for the Subha Masalas website (live mode).
 window.ANJARAI_CONFIG = {
   // Starting WhatsApp number for orders. The seller can change it later in
   // Seller dashboard > Shop settings.
-  whatsapp: "919791130573",
+  whatsapp: "919626262960",
 
   // The only email allowed into the seller dashboard.
   ownerEmail: "palaniappan837@gmail.com",
